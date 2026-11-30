@@ -1,58 +1,109 @@
-# Assigment2
-#Basic Forks and C Style Development
 
-##Description:
+# Basic Forks and C Style Development
 
-This project is about some basic concepts in os using C programming and linux commands.
-it demonstrates how to create processes , manage running processes , compile C programs , and link multiple files together.
-##Features:
+## Description
 
-Creating process using fork().
-Getting PID using getpid().
-Running processes in the background.
-Managing processes using linux commands.
-Linking multiple C source files (Linker).
-Checking shared libraries using ldd (Loader).
-Compiling programs using makefile.
-##Requirements: To run this project , we need:
+- This project covers basic Operating System concepts using C programming and Linux commands.
+- It demonstrates process creation, process management, compiling C programs, linking multiple source files, and inspecting shared libraries.
 
-Ubuntu Linux.
-GCC compiler.
-Terminal.
-##Installation: 1- make sure that GCC and Make are installed on Ubuntu. can install them using this commands :
+## Features
 
-sudo apt install gcc
-sudo apt update
-sudo apt install build-essential 2- open the project dir in the terminal.
-##Usage: -> To compile all programs , run :
+- Creating processes using `fork()`.
+- Getting process IDs using `getpid()`.
+- Running processes in the background.
+- Managing processes using Linux commands.
+- Linking multiple C source files.
+- Inspecting shared libraries using `ldd`.
+- Compiling C programs using GCC.
 
-make -> To run the programs , use their executable names :
-./ex1_process_creation
-./ex5_output_program
-./ex6_simple_program -> To remove the generated executable files , run :
+## Requirements
+
+To run this project, the following are required:
+
+- Ubuntu Linux.
+- GCC compiler.
+- Make.
+
+## Installation
+
+1. Update the package list:
+
+   ```bash
+   sudo apt update
+   ```
+
+2. Install GCC and Make:
+
+   ```bash
+   sudo apt install build-essential
+   ```
+
+3. Open the project directory in the terminal.
+
+## Usage
+
+To compile all programs, run:
+
+```bash
+make
+```
+
+To run the programs:
+
+```bash
+./process_connection
+./output_program
+./simple_program
+```
+
+To remove generated executable files:
+
+```bash
 make clean
-##Programs:
+```
 
-###1-Process Creation :
+## Programs
 
-The first program demonstrates how to create a new process using fork().
-it checks the return value to detemine whether the code is running in the parent process or the child process.
-it uses getpid() to display the PID. ###2-Process Management : -> This part demonstrates how to manage processes using linux commands. -> Some of the commands used are :
-sleep : Runs a process for a specific amount of time.
-jobs : Displays background jobs.
-ps : Displays running Processes.
-kill : Terminates a process.
-kill -STOP : Pauses a process.
-kill -CONT : Resumes a paused process. ###3-Linking Multiple C files :
-this example contains 2 c files . the first file defines a function called hello() , while the second file calls that functions.
-Both files are compiled and linked together to create one executable program. ###4-Shared Libraries :
-The final program demonstrates how to compile and run a simple c program.
-The ldd command is used to dispaly the shared libraries required by the executable.
-These libraries help program use functions provided by the system.
-##MakeFile:
+### 1. Process Creation
 
-The makefile is used to compile all the c programs automatically instead of writing separate GCC commands every time.
-it provides a clean target to remove the generated excutable files.
-##License:
+- Demonstrates creating a new process using `fork()`.
+- Checks the return value of `fork()` to distinguish between the parent and child processes.
+- Uses `getpid()` to display process IDs.
 
-This project is distributed under the MIT License. See the license file for more info.
+### 2. Process Management
+
+This section demonstrates managing processes using Linux commands:
+
+- `sleep`: Runs a process for a specified duration.
+- `jobs`: Displays background jobs.
+- `ps`: Displays running processes.
+- `kill`: Terminates a process.
+- `kill -STOP`: Pauses a process.
+- `kill -CONT`: Resumes a paused process.
+
+### 3. Linking Multiple C Files
+
+- Contains two C source files.
+- `file1.c` defines a function called `hello()`.
+- `file2.c` calls the `hello()` function.
+- Both files are compiled and linked into a single executable.
+
+### 4. Loader and Shared Libraries
+
+- Demonstrates compiling and running a simple C program.
+- Uses `ldd` to display the shared libraries required by the executable.
+- These libraries provide functions used by the program.
+
+## Makefile
+
+- Compiles the C programs automatically using Make.
+- Avoids writing separate GCC commands for every program.
+- Includes a `clean` target to remove generated executable files.
+
+## Screenshots
+
+Screenshots demonstrate the compilation and execution of the different lab examples.
+
+## License
+
+This project is licensed under the MIT License.
